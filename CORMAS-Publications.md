@@ -1,11 +1,26 @@
 #2015
 #2014
-Becu, N., C. Raimond, E. Garine, M. Deconchat and K. Kokou (2014). "Coupling Environmental and Social Processes to Simulate the Emergence of a Savannah Landscape Mosaic Under Shifting Cultivation and Assess its Sustainability." Journal of Artificial Societies and Social Simulation 17(1): 1.  (model code can be download on http://cormas.cirad.fr/en/applica/mopagrib.htm or http://www.openabm.org/model/3807).
+- Becu, N., C. Raimond, E. Garine, M. Deconchat and K. Kokou (2014). "Coupling Environmental and Social Processes to Simulate the Emergence of a Savannah Landscape Mosaic Under Shifting Cultivation and Assess its Sustainability." Journal of Artificial Societies and Social Simulation 17(1): 1.  (model code can be download on http://cormas.cirad.fr/en/applica/mopagrib.htm or http://www.openabm.org/model/3807).
 
-Becu, N., N. Frascaria-Lacoste and J. Latune (2014). Distributed Asymmetric Simulation - Enhancing Participatory Simulation Using the Concept of Habitus. ISAGA 2014: The shift from teaching to learning: Individual, Collective and Organizational Learning through Gaming Simulation, Dornbirn, Austria, Bertelsmann.
+- Becu, N., N. Frascaria-Lacoste and J. Latune (2014). Distributed Asymmetric Simulation - Enhancing Participatory Simulation Using the Concept of Habitus. ISAGA 2014: The shift from teaching to learning: Individual, Collective and Organizational Learning through Gaming Simulation, Dornbirn, Austria, Bertelsmann.
+
+- Bommel, P., Piketty, M-G, Sist, P., Burlamaqui Bendahan, A., Barbosa, T. 2014. New opportunities for small-scale farmers of the Amazon to strengthen hazards resilience while preserving forests − field experiments combined with agent-based modelling. In: Katila, P., Galloway, G., de Jong, W., Pacheco, P. and Mery, G. (eds.). 2014. Forests under pressure – Local responses to global issues. IUFRO World Series Volume 32, 83-96. ISBN 978-3-902762-30-6
+
+- Bommel P., Dieguez F., Bartaburu D., Duarte E., Montes E., Pereira M., Corral J., Lucena C. and Morales H., 2014. A Further Step Towards Participatory Modelling. Fostering Stakeholder Involvement in Designing Models by Using Executable UML. Journal of Artificial Societies and Social Simulation 17 (1) 6. <http://jasss.soc.surrey.ac.uk/17/1/6.html> 
+
+- Dieguez Cameroni F.J., Terra R., Tabarez S., Bommel P., Corral J., Bartaburu D., Pereira M., Montes E., Duarte E., Morales Grosskopf. H., 2014. Virtual experiments using a participatory multi-agent model to explore interactions between climatic variability and management decisions in extensive grazing systems in the basaltic region of Uruguay. Agricultural Systems, Volume 130, September 2014, Pages 89-104, ISSN 0308-521X, http://dx.doi.org/10.1016/j.agsy.2014.07.002.  (http://www.sciencedirect.com/science/article/pii/S0308521X14000882) 
 
 #2013
+
+- Le Page C., Bazile D., Becu N., Bommel P., Bousquet F., Etienne M., Mathevet R., Souchère V., Trébuil G. and Weber J. 2013. Agent-Based Modelling and Simulation Applied to Environmental Management. Pages 499-540 in B. Edmonds and R. Meyer (eds.), Simulating Social Complexity. Springer-Verlag Berlin Heidelberg. DOI 10.1007/978-3-540-93813-2_19
+
 #2012
 - Christophe Le Page, Nicolas Becu, Pierre Bommel and François Bousquet, Participatory Agent-Based Simulation for Renewable Resource Management: The Role of the Cormas Simulation Platform to Nurture a Community of Practice, Journal of Artificial Societies and Social Simulation 15 (1) 10, http://jasss.soc.surrey.ac.uk/15/1/10.html
 
-Becu, N. (2012). "Effets of rainfall variability on farm income disparity and inequity in a small catchment of Northern-Thailand: a multi-agent simulation investigation." Territoire en mouvement Inégalités et iniquités face aux changements climatiques(14-15): 92-105. (a cormas patch for monitoring farm economic results was developed for this model and is available on sourceforge http://sourceforge.net/projects/mas-farmeco/)
+- Becu, N. (2012). "Effets of rainfall variability on farm income disparity and inequity in a small catchment of Northern-Thailand: a multi-agent simulation investigation." Territoire en mouvement Inégalités et iniquités face aux changements climatiques(14-15): 92-105. (a cormas patch for monitoring farm economic results was developed for this model and is available on sourceforge http://sourceforge.net/projects/mas-farmeco/)
+
+- Morales Grosskopf H., Bartaburu D., Dieguez F., Bommel P., Tourrand J.F.  2012. Local Knowledge, Agents and Models for the adaptation to climatic variability of livestock farmers in Uruguay. 10th European IFSA Symposium, Aarhus, Dinamarca, Julio 2012.
+
+- Galtier, F., Bousquet, F., Antona, M., Bommel, P., 2012. Markets as communication systems. Journal of Evolutionary Economics. Volume 22, 1, January 2012. pp 161-201 http://www.springerlink.com/content/n278j48372861574/ 
+
+- Bommel, P., Poccard-Chapuis, R., Bendahan, A.B., Coudel, E., 2012. An ABM to Monitor Landscape Dynamics and to Undertake Collective Foresight Investigations in the Amazon. Third Brazilian Workshop on Social Simulation (BWSS 2012), Curitiba, Brazil, pp. 91-98. ISBN: 978-1-4673-5673-2 DOI: 10.1109/bwss.2012.18
