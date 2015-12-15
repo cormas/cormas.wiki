@@ -1,4 +1,14 @@
 #2015
+- Bommel P., Bautista P., Vignola R., Leclerc G., 2015. Entender y apoyar las decisiones de gestión de los recursos hídricos en el contexto del cambio climático. Un enfoque de modelación de acompañamiento para Nicoya, Guanacaste, Costa Rica. II Congreso Economía Agrícola y Agronegocios, Facultad de Ciencias Agroalimentarias de la Universidad de Costa Rica, San Pedro Montes de Oca el 14 y 15 de octubre del 2015
+
+- Bommel P., Bonnet M.P., Coudel E., Haentjens E., Nunes Kraus C., Laques A.E., Melo G., Nasuti S., Souza Nogueira I.(2015). From scientific models to Companion Modelling: engaging a dialogue with local actors in an Amazonian floodplain about biodiversity management at a territorial level. ICCB : 27th International Congress for Conservation Biology - 4th European Congress for Conservation Biology. August 2-6 2015, Montpellier - France
+
+- Morales Grosskopf, H., Tourrand, J. F., Bartaburu, D., Dieguez, F., Bommel, P., Corral, J., … Hegedus, P. (2015). Use of simulations to enhance knowledge integration and livestock producers’ adaptation to variability in the climate in northern Uruguay. The Rangeland Journal, 37(4), 425‑432.
+
+- Bommel P., Bécu N., Le Page C., Bousquet F., 2015. Cormas, an Agent-Based simulation platform for coupling human decisions with computerized dynamics. In, Proceedings of the 46th ISAGA conference, 15-20 of July 2015, Kyoto. pp. 6.18.3 - 6.18.27. ISBN 978-4-902590-44-9
+
+- Bommel P., Bécu N., 2015. Playing with Cormas, an interactive ABM platform for managing natural resources collectively. In, Proceedings of the 46th ISAGA conference - Game Play Session, 15-20 of July 2015, Kyoto. pp 6.19.251 – 6.19.253. ISBN 978-4-902590-44-9
+
 #2014
 - Becu, N., C. Raimond, E. Garine, M. Deconchat and K. Kokou (2014). "Coupling Environmental and Social Processes to Simulate the Emergence of a Savannah Landscape Mosaic Under Shifting Cultivation and Assess its Sustainability." Journal of Artificial Societies and Social Simulation 17(1): 1.  (model code can be download on http://cormas.cirad.fr/en/applica/mopagrib.htm or http://www.openabm.org/model/3807).
 
