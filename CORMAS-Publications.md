@@ -24,6 +24,8 @@
 
 - Le Page C., Bazile D., Becu N., Bommel P., Bousquet F., Etienne M., Mathevet R., Souchère V., Trébuil G. and Weber J. 2013. Agent-Based Modelling and Simulation Applied to Environmental Management. Pages 499-540 in B. Edmonds and R. Meyer (eds.), Simulating Social Complexity. Springer-Verlag Berlin Heidelberg. DOI 10.1007/978-3-540-93813-2_19
 
+- Felipe C. Bacelar, Carlos J. P. Lucena and Pierre Bommel, 2013. Using Interest Management to Improve Load Balancing in Distributed Simulations. VII WESAAC 2013, Workshop-Escola de Sistemas de Agentes,  Brandão, A.A.F.; Bordini, R.H.; Sichman, J.S. São Paulo, May, 26-29th 2013. ISSN 2177-2096
+
 #2012
 - Christophe Le Page, Nicolas Becu, Pierre Bommel and François Bousquet, Participatory Agent-Based Simulation for Renewable Resource Management: The Role of the Cormas Simulation Platform to Nurture a Community of Practice, Journal of Artificial Societies and Social Simulation 15 (1) 10, http://jasss.soc.surrey.ac.uk/15/1/10.html
 
