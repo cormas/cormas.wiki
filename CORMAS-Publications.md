@@ -9,7 +9,7 @@
 
 - Bommel P., Bonnet M.P., Coudel E., Haentjens E., Nunes Kraus C., Melo G., Nasuti S., Le Page C., 2016. Livelihoods of Local Communities in an Amazonian Floodplain Coping with Global Changes. From Role-Playing Games to Hybrid Simulations to Involve Local Stakeholders in Participatory Foresight Study at Territorial Level. . In: Sauvage, S.,Sánchez-Pérez, J.M., Rizzoli, A.E. (Eds.), 2016. Proceedings of the 8th International Congress on Environmental Modelling and Software, July 10-14, Toulouse, FRANCE. ISBN: 978-88-9035-745-9. pp 1140-1147
 
-Bommel, P. 2016. La modélisation participative, un lieu privilégié pour l’interdisciplinarité? - Participatory modeling: an ideal place for interdisciplinarity?  The Integration and Implementation Insights blog - I2Insights. [http://i2insights.org/2016/04/07/participatory-modeling-for-interdisciplinarity/](http://i2insights.org/2016/04/07/participatory-modeling-for-interdisciplinarity/)
+- Bommel, P. 2016. La modélisation participative, un lieu privilégié pour l’interdisciplinarité? - Participatory modeling: an ideal place for interdisciplinarity?  The Integration and Implementation Insights blog - I2Insights. [http://i2insights.org/2016/04/07/participatory-modeling-for-interdisciplinarity/](http://i2insights.org/2016/04/07/participatory-modeling-for-interdisciplinarity/)
 
 #2015
 - Bommel P., Bautista P., Vignola R., Leclerc G., 2015. Entender y apoyar las decisiones de gestión de los recursos hídricos en el contexto del cambio climático. Un enfoque de modelación de acompañamiento para Nicoya, Guanacaste, Costa Rica. II Congreso Economía Agrícola y Agronegocios, Facultad de Ciencias Agroalimentarias de la Universidad de Costa Rica, San Pedro Montes de Oca el 14 y 15 de octubre del 2015
