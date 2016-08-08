@@ -1,3 +1,16 @@
+#2016
+- Bommel, P., Becu, N., Le Page, C., & Bousquet, F. 2016. Cormas: An Agent-Based Simulation Platform for Coupling Human Decisions with Computerized Dynamics. In T. Kaneda, H. Kanegae, Y. Toyoda, & P. Rizzi (Éd.), Simulation and Gaming in the Network Society. Volume 9 of the series Translational Systems Sciences pp 387-410. Springer Singapore. DOI: 10.1007/978-981-10-0575-6_27
+
+- Uhnak P. & Bommel P., 2016. Facilitating the Design of ABM and the Code Generation to Promote Participatory Modelling. In: Sauvage, S.,Sánchez-Pérez, J.M., Rizzoli, A.E. (Eds.), 2016. Proceedings of the 8th International Congress on Environmental Modelling and Software, July 10-14, Toulouse, FRANCE. ISBN: 978-88-9035-745-9. pp. 827-835
+
+- Bautista Solís P., Belmín C., Leclerc G., Antona M., Morataya R. & Bommel P., 2016. Challenges for involving water stakeholders in educational and decision-making participatory processes supported by ABM. . In: Sauvage, S.,Sánchez-Pérez, J.M., Rizzoli, A.E. (Eds.), 2016. Proceedings of the 8th International Congress on Environmental Modelling and Software, July 10-14, Toulouse, FRANCE. ISBN: 978-88-9035-745-9. p 1179
+
+- Bécu N., Bommel P., Le Page C., Bousquet F., 2016. Participatory simulation and learning process: technology matters! . In: Sauvage, S.,Sánchez-Pérez, J.M., Rizzoli, A.E. (Eds.), 2016. Proceedings of the 8th International Congress on Environmental Modelling and Software, July 10-14, Toulouse, FRANCE. ISBN: 978-88-9035-745-9. p 840
+
+- Bommel P., Bonnet M.P., Coudel E., Haentjens E., Nunes Kraus C., Melo G., Nasuti S., Le Page C., 2016. Livelihoods of Local Communities in an Amazonian Floodplain Coping with Global Changes. From Role-Playing Games to Hybrid Simulations to Involve Local Stakeholders in Participatory Foresight Study at Territorial Level. . In: Sauvage, S.,Sánchez-Pérez, J.M., Rizzoli, A.E. (Eds.), 2016. Proceedings of the 8th International Congress on Environmental Modelling and Software, July 10-14, Toulouse, FRANCE. ISBN: 978-88-9035-745-9. pp 1140-1147
+
+Bommel, P. 2016. La modélisation participative, un lieu privilégié pour l’interdisciplinarité? - Participatory modeling: an ideal place for interdisciplinarity?  The Integration and Implementation Insights blog - I2Insights. [http://i2insights.org/2016/04/07/participatory-modeling-for-interdisciplinarity/](http://i2insights.org/2016/04/07/participatory-modeling-for-interdisciplinarity/)
+
 #2015
 - Bommel P., Bautista P., Vignola R., Leclerc G., 2015. Entender y apoyar las decisiones de gestión de los recursos hídricos en el contexto del cambio climático. Un enfoque de modelación de acompañamiento para Nicoya, Guanacaste, Costa Rica. II Congreso Economía Agrícola y Agronegocios, Facultad de Ciencias Agroalimentarias de la Universidad de Costa Rica, San Pedro Montes de Oca el 14 y 15 de octubre del 2015
 
