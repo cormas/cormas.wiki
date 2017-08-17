@@ -27,6 +27,31 @@ Currently the Metacello groups are:
 
 The following expressions are available to test the ported UI code:
 
-`CMSpecModelComments new openWithSpec.`
-`CMSpecEntityAddInterface new openWithSpec.`
+`
+CMSpecModelComments new openWithSpec.
+CMSpecEntityAddInterface new openWithSpec.
+`
 
+## UI Helpers for porting Spec code
+
+### CodeGenerator
+
+The CodeGenerator package ([http://www.smalltalkhub.com/#!/~hernan/CodeGenerator](http://www.smalltalkhub.com/#!/~hernan/CodeGenerator)) is available in Pharo and can help to perform automatic code generation which can help in the Cormas port to Pharo. 
+
+To install the CodeGenerator, please evaluate the following code:
+
+`Gofer it
+    smalltalkhubUser: 'hernan' project: 'CodeGenerator';
+    configuration;
+    loadDevelopment.`
+
+Once loaded, the following expression can be used to create a Spec UI template which later can be customized to add UI (composable) models, layout, events, etc.
+
+`CGStSpec new
+	targetClassCategory: 'Cormas-UI';
+	targetClassPrefix: 'CMSpec';	
+	targetClass: 'EntityAddInterface';
+	addInstanceVariablesWithAccessors: #('entityName' 'entityElementType' 'toolbar');	
+	title: 'Create a kind of Entity';
+	generateMethods;
+	generateClassMethods.`
