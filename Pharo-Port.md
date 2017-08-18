@@ -21,14 +21,21 @@ Currently the Metacello groups are:
 * UI uses Spec and SpecUIAddOns widget libraries. Spec is currently loaded by default in most official Pharo images. 
 * SpecUIAddOns ([http://www.smalltalkhub.com/#!/~hernan/SpecUIAddOns](http://www.smalltalkhub.com/#!/~hernan/SpecUIAddOns)) is a library on top of Spec, which contains helper classes and convenience methods.
 * All UI classes based in Spec are prefixed with CMSpec. 
-* Roassal2 will be used to draw figures 
+* Roassal2 will be used to draw figures.
+* ProjectFramework ([http://www.smalltalkhub.com/#!/~hernan/ProjectFramework](http://www.smalltalkhub.com/#!/~hernan/ProjectFramework)) is used to generate project UI and support classes for project management.
 
 ## Already ported
 
 The following expressions are available to test the ported UI code:
 
 ```Smalltalk
+" Open main window "
+CMSpecProjectWindow open.
+
+" Open model comments UI "
 CMSpecModelComments new openWithSpec.
+
+" Open window to configure interface when adding spatial entity "
 CMSpecEntityAddInterface new openWithSpec.
 ```
 
