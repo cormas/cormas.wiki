@@ -23,8 +23,9 @@ Currently the Metacello groups are:
 * All UI classes based in Spec are prefixed with CMSpec. 
 * Roassal2 will be used to draw figures.
 * ProjectFramework ([http://www.smalltalkhub.com/#!/~hernan/ProjectFramework](http://www.smalltalkhub.com/#!/~hernan/ProjectFramework)) is used to generate project UI and support classes for project management.
+* In CORMAS for Pharo, one should load .st (Smalltalk source) files instead of VisualWorks parcels (.pcl).
 
-## Already ported
+## Ported/Porting in progress
 
 The following expressions are available to test the ported UI code:
 
@@ -37,6 +38,9 @@ CMSpecModelComments new openWithSpec.
 
 " Open window to configure interface when adding spatial entity "
 CMSpecEntityAddInterface new openWithSpec.
+
+" Open window to configure settings before launchin simulation "
+CMSpecConfirmBeforeLaunch new openWithSpec.
 ```
 
 ## UI Helpers for porting Spec code
