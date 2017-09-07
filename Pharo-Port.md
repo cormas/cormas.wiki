@@ -2,6 +2,18 @@
 
 Main page for documentation about the Cormas Pharo port.
 
+# Installation
+
+To install the developement version in Pharo 6, please evaluate:
+
+```smalltalk
+Gofer new
+   url: 'http://smalltalkhub.com/mc/SergeStinckwich/CORMAS/main';
+   package: 'ConfigurationOfCormas';
+   load.
+(Smalltalk at: #ConfigurationOfCormas) loadDevelopment
+```
+
 # Logical Structure
 
 The Cormas package in Pharo is currently being structured initially in the Metacello Configuration class (ConfigurationOfCormas). It will be updated to the newer Baseline "format" suitable for GitHub integration in the future.
