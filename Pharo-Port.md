@@ -38,9 +38,9 @@ Currently the Metacello groups are:
 * In CORMAS for Pharo, one should load .st (Smalltalk source) files instead of VisualWorks parcels (.pcl).
 
 * The Cormas class which has too many responsabilities (377 instance methods, 301 class methods) has been splitted into several classes: 
-** CMProjectModel for specific model behavior 
-** CMProjectApplication for global Cormas application behavior.
-** CGStCormas for code generation
+  * CMProjectModel for specific model behavior 
+  * CMProjectApplication for global Cormas application behavior.
+  * CGStCormas for code generation
 * All strings are accessed through a translator class (CMTranslator) to support multiple languages.
 * EntityAdditionInterface (UI class) was splitted in 3 classes: 
 ** CMSpecAgentAddInterface (for social entities), 
