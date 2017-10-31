@@ -43,45 +43,45 @@ Currently the Metacello groups are:
   * CGStCormas for code generation
 * All strings are accessed through a translator class (CMTranslator) to support multiple languages.
 * EntityAdditionInterface (UI class) was splitted in 3 classes: 
-** CMSpecAgentAddInterface (for social entities), 
-** CMSpecEntityAddInterface (for spatial entities) and 
-** CMSpecPassiveAddInterface (for passive entities)
+  * CMSpecAgentAddInterface (for social entities), 
+  * CMSpecEntityAddInterface (for spatial entities) and 
+  * CMSpecPassiveAddInterface (for passive entities)
 
 ## Ported/Porting in progress
 
 * Metacello (ConfigurationOf) preparation (Completed)
 * NSI Installer Script (Completed)
 * Project Model (Completed)
-** FSM (Completed)
-*** Disable/Enabled menu entries (Completed with bugs)
-*** Translation menu (ToDo)
+  * FSM (Completed)
+    * Disable/Enabled menu entries (Completed with bugs)
+    * Translation menu (ToDo)
 * Translator Model (Completed)
 * CORMAS Windows
-** Entity Addition
-*** Social (Completed)
-*** Spatial (Completed)
-*** Passive (Completed)
-** Model Comments (Completed)
-** Confirmation before launching (80%)
-** Probes (ToDo)
-*** Attributes (80%)	
-*** Initial number of instances (ToDo)
-*** PoV Setter (ToDo)
-*** Picture Library (ToDo)
-*** Image Editor (ToDo)
-*** Figure Editor (ToDo)
-*** Diagram Chooser (ToDo)
-*** Visualization Charts
-*** Visualization Space
-*** Simulation Interface
-*** Simulation Parameters
-*** Simulation Information
-*** Stochastic Analysis setter
-*** OAT Analysis setter
-*** Create instances
-** CodeGenerator
-*** Templates (Working)
-*** Integration (Completed)
+  * Entity Addition
+    * Social (Completed)
+    * Spatial (Completed)
+    * Passive (Completed)
+  * Model Comments (Completed)
+* Confirmation before launching (80%)
+* Probes (ToDo)
+  * Attributes (80%)	
+  * Initial number of instances (ToDo)
+  * PoV Setter (ToDo)
+  * Picture Library (ToDo)
+  * Image Editor (ToDo)
+  * Figure Editor (ToDo)
+  * Diagram Chooser (ToDo)
+  * Visualization Charts (ToDo)
+  * Visualization Space (ToDo)
+  * Simulation Interface (ToDo)
+  * Simulation Parameters (ToDo)
+  * Simulation Information (ToDo)
+  * Stochastic Analysis setter (ToDo)
+  * OAT Analysis setter (ToDo)
+  * Create instances
+ * CodeGenerator
+   * Templates (Working)
+   * Integration (Completed)
 
 The following expressions are available to test the ported UI code:
 
