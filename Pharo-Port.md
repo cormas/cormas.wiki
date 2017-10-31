@@ -126,3 +126,20 @@ CGStSpec new
 	generateMethods;
 	generateClassMethods.
 ```
+
+## Screenshots
+
+![](https://k61.kn3.net/A/C/6/A/6/1/7CD.png/6/1/7CD.png)
+
+![](https://k61.kn3.net/B/2/1/C/7/E/EBF.png)
+![](https://k60.kn3.net/4/5/9/1/D/C/0A6.png)
+![](https://k61.kn3.net/F/A/2/9/F/E/8A4.png)
+![](https://k60.kn3.net/5/D/D/B/C/B/FB0.png)
+![](https://k60.kn3.net/9/B/5/1/5/1/BD1.png)
+![](https://k60.kn3.net/8/2/F/6/A/A/B97.png)
+![](https://k61.kn3.net/A/7/9/8/A/C/732.png)
+![](https://k60.kn3.net/2/B/8/A/F/6/24E.png)
+![](https://k60.kn3.net/4/8/5/E/2/C/40A.png)
+![](https://k61.kn3.net/3/E/5/4/C/3/6BF.png)
+![](https://k60.kn3.net/C/D/2/C/4/4/9FA.png)
+![](https://k61.kn3.net/C/A/8/2/1/1/BFF.png)
