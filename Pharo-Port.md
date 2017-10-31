@@ -37,7 +37,51 @@ Currently the Metacello groups are:
 * ProjectFramework ([http://www.smalltalkhub.com/#!/~hernan/ProjectFramework](http://www.smalltalkhub.com/#!/~hernan/ProjectFramework)) is used to generate project UI and support classes for project management.
 * In CORMAS for Pharo, one should load .st (Smalltalk source) files instead of VisualWorks parcels (.pcl).
 
+* The Cormas class which has too many responsabilities (377 instance methods, 301 class methods) has been splitted into several classes: 
+** CMProjectModel for specific model behavior 
+** CMProjectApplication for global Cormas application behavior.
+** CGStCormas for code generation
+* All strings are accessed through a translator class (CMTranslator) to support multiple languages.
+* EntityAdditionInterface (UI class) was splitted in 3 classes: 
+** CMSpecAgentAddInterface (for social entities), 
+** CMSpecEntityAddInterface (for spatial entities) and 
+** CMSpecPassiveAddInterface (for passive entities)
+
 ## Ported/Porting in progress
+
+* Metacello (ConfigurationOf) preparation (Completed)
+* NSI Installer Script (Completed)
+* Project Model (Completed)
+** FSM (Completed)
+*** Disable/Enabled menu entries (Completed with bugs)
+*** Translation menu (ToDo)
+* Translator Model (Completed)
+* CORMAS Windows
+** Entity Addition
+*** Social (Completed)
+*** Spatial (Completed)
+*** Passive (Completed)
+** Model Comments (Completed)
+** Confirmation before launching (80%)
+** Probes (ToDo)
+*** Attributes (80%)	
+*** Initial number of instances (ToDo)
+*** PoV Setter (ToDo)
+*** Picture Library (ToDo)
+*** Image Editor (ToDo)
+*** Figure Editor (ToDo)
+*** Diagram Chooser (ToDo)
+*** Visualization Charts
+*** Visualization Space
+*** Simulation Interface
+*** Simulation Parameters
+*** Simulation Information
+*** Stochastic Analysis setter
+*** OAT Analysis setter
+*** Create instances
+** CodeGenerator
+*** Templates (Working)
+*** Integration (Completed)
 
 The following expressions are available to test the ported UI code:
 
