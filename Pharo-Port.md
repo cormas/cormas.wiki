@@ -7,11 +7,11 @@ Main page for documentation about the Cormas Pharo port.
 To install the developement version in Pharo 6, please evaluate:
 
 ```smalltalk
-Gofer new
-   url: 'http://smalltalkhub.com/mc/SergeStinckwich/CORMAS/main';
-   package: 'ConfigurationOfCormas';
-   load.
-(Smalltalk at: #ConfigurationOfCormas) loadDevelopment
+Metacello new
+	smalltalkhubUser: 'SergeStinckwich' project: 'CORMAS';
+	configuration: 'Cormas';
+	version: #development;
+	load.
 ```
 
 # Logical Structure
