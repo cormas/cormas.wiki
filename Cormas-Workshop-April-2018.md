@@ -3,7 +3,8 @@
 - Local organizers: TBC
 - Online meeting on Pharo Discord channel #cormas - Discord invitation here: http://discord.gg/Sj2rhxn
 # Attendees 
-- XXX
+- Nicolas Becu
+
 # Prepare your Pharo image before attending
 
 Load the last CORMAS dev version in a Pharo 6.1 image : 
