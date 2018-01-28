@@ -4,7 +4,7 @@
 - Online meeting on Pharo Discord channel #cormas - Discord invitation here: http://discord.gg/Sj2rhxn
 # Attendees 
 - Nicolas Becu
-
+- Nick Papoulias
 # Prepare your Pharo image before attending
 
 Load the last CORMAS dev version in a Pharo 6.1 image : 
