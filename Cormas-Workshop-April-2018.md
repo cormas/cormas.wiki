@@ -1,4 +1,4 @@
-- Date : April 6-7, 2018
+- Date : April 5-6, 2018
 - Place: La Rochelle, France (to be completed)
 - Local organizers: TBC
 - Online meeting on Pharo Discord channel #cormas - Discord invitation here: http://discord.gg/Sj2rhxn
@@ -16,3 +16,7 @@ Metacello new
 ```
 
 # Program (TBC)
+- April 5th Morning
+- April 5th Afternoon
+- April 6th Morning
+- April 6th Afternoon
