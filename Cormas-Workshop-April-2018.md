@@ -1,5 +1,5 @@
 - Date : April 5-6, 2018
-- Place: La Rochelle, France (To Be Completed)
+- Place: La Rochelle, France (UMR LIENSs, 2 rue Olympe de Gouges, 17000 La Rochelle)
 - Local organizers: TBC
 - Online meeting on Pharo Discord channel #cormas - Discord invitation here: http://discord.gg/Sj2rhxn
 # Attendees 
