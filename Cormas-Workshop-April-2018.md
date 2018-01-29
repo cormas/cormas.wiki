@@ -21,6 +21,14 @@ Metacello new
 - ongoing and future developments to be schedule for cormas dev on pharo
     - UI development
 - a tutorial “Cormas-pharo for dummies”
+     - how to install
+     - how to test and run and current cormas version
+     - how to use github to get info on 
+             - what are the ongoing developments 
+             - what is everyone doing at present
+     - how to use github to contribute,
+             - inform others on what we are working on
+             - post new code development
 
 # Program (TBC)
 - April 5th Morning
