@@ -20,7 +20,7 @@ Metacello new
 # Topics (TBC)
 - ongoing and future developments to be schedule for cormas dev on pharo
     - UI development
-    - interactive modeling and simulation features 
+    - features for interactive modeling and simulation
 - Reflexion on interactive modeling and simulation within Participatory modeling
 - a tutorial “Cormas-pharo for dummies”
      - how to install
