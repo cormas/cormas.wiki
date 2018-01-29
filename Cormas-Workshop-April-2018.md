@@ -40,6 +40,6 @@ Metacello new
 - April 5th Morning
      - Conceptualization of Human–computer interaction (HCI) during simulation runs : 1 hour of presentation and discussion of some attempts to conceptualize the HCI aspects of Cormas - by Nick and Nico
 - April 5th Afternoon
-     - Training: Pharo for modelers (training session covering Pharo usage, libraries and material related to ABMs)
+     - Training: Pharo for modelers (training session covering Pharo usage, libraries and material related to ABMs) -- by Nick (2 hour session)
 - April 6th Morning
 - April 6th Afternoon
