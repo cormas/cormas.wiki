@@ -21,6 +21,7 @@ Metacello new
 - ongoing and future developments to be schedule for cormas dev on pharo
     - UI development
     - interactive modeling and simulation features 
+- Reflexion on interactive modeling and simulation within Participatory modeling
 - a tutorial “Cormas-pharo for dummies”
      - how to install
      - how to test and run and current cormas version
