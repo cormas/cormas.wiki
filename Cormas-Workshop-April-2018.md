@@ -24,6 +24,7 @@ Metacello new
 - ongoing and future developments to be schedule for cormas dev on pharo
     - UI development
     - features for interactive modeling and simulation
+Training: Pharo for modelers (session covering Pharo usage, libraries and material related to ABMs)
 - Reflexion on interactive modeling and simulation within Participatory modeling
 - a tutorial “Cormas-pharo for dummies”
      - how to install
@@ -37,8 +38,8 @@ Metacello new
 
 # Program (TBC)
 - April 5th Morning
-     - Conceptualization of Human–computer interaction (HCI) during simulation run : 1 hour of presentation and discussion of some attempts to conceptualization the HCI for Cormas - by Nick and Nico
+     - Conceptualization of Human–computer interaction (HCI) during simulation runs : 1 hour of presentation and discussion of some attempts to conceptualize the HCI aspects of Cormas - by Nick and Nico
 - April 5th Afternoon
-     - Training on Pharo for modelers. 1 ou 2 hours - by Nick
+     - Training: Pharo for modelers (training session covering Pharo usage, libraries and material related to ABMs)
 - April 6th Morning
 - April 6th Afternoon
