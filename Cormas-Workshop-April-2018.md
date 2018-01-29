@@ -24,7 +24,7 @@ Metacello new
 - ongoing and future developments to be schedule for cormas dev on pharo
     - UI development
     - features for interactive modeling and simulation
-Training: Pharo for modelers (session covering Pharo usage, libraries and material related to ABMs)
+- Training: Pharo for modelers (session covering Pharo usage, libraries and material related to ABMs)
 - Reflexion on interactive modeling and simulation within Participatory modeling
 - a tutorial “Cormas-pharo for dummies”
      - how to install
