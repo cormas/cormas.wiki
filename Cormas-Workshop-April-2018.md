@@ -27,8 +27,8 @@ Metacello new
          - what are the ongoing developments
          - what is everyone doing at present
      - how to use github to contribute,
-             - inform others on what we are working on
-             - post new code development
+         - inform others on what we are working on
+         - post new code development
 
 # Program (TBC)
 - April 5th Morning
