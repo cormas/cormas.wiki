@@ -5,6 +5,9 @@
 # Attendees 
 - Nicolas Becu
 - Nick Papoulias
+- Christophe Le Page bu skype from Brasilia (-5 hours from Paris time)
+- Pierre Bommel
+- others to confirm
 # Prepare your Pharo image before attending
 
 Load the last CORMAS dev version in a Pharo 6.1 image : 
