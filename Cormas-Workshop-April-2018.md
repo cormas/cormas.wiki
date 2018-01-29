@@ -18,6 +18,9 @@ Metacello new
 ```
 
 # Topics (TBC)
+- ongoing and future developments to be schedule for cormas dev on pharo
+    - UI development
+- a tutorial “Cormas-pharo for dummies”
 
 # Program (TBC)
 - April 5th Morning
