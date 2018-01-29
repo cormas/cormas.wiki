@@ -5,8 +5,9 @@
 # Attendees 
 - Nicolas Becu
 - Nick Papoulias
-- Christophe Le Page bu Discord confcall (see above) from Brasilia (-5 hours from Paris time)
+- Christophe Le Page by Discord confcall (see above) from Brasilia (-5 hours from Paris time)
 - Pierre Bommel
+- Hernán Morales Durand by Discord confcall (see above) from  Buenos Aires (-4 hours from Paris time)
 - others to confirm
 # Prepare your Pharo image before attending
 
