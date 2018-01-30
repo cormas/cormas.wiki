@@ -22,7 +22,7 @@ Metacello new
 ```
 
 # Topics (TBC)
-- ongoing and future developments to be schedule for cormas dev on pharo
+- ongoing and future developments to be schedule for cormas dev on Pharo
     - UI development
     - features for interactive modeling and simulation
 - Training: Pharo for modelers (session covering Pharo usage, libraries and material related to ABMs)
