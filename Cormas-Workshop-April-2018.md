@@ -25,6 +25,10 @@ Metacello new
 - ongoing and future developments to be schedule for cormas dev on Pharo
     - UI development
     - features for interactive modeling and simulation
+- ongoing research on Cormas development for Participatory modelling (miscellaneous ongoing dev projects to enhance Cormas kit for Participatory modelling)
+     - current devs by Pierre on Cormas (Cormas VW or Cormas pharo)
+     - current devs by Nico on Cormas (Cormas VW)
+     - ..others
 - Training: Pharo for modelers (session covering Pharo usage, libraries and material related to ABMs)
 - Reflexion on interactive modeling and simulation within Participatory modeling
 - a tutorial “Cormas-pharo for dummies”
