@@ -1,4 +1,4 @@
-A Cormas model package is composed of different files:
+In Cormas, a model is composed of different files (grouped into a folder labeled with the model name):
 
 - Smalltalk code (pcl or pst files)
 - maps files. Maps files are ASCII files encoded with ESRI: https://en.wikipedia.org/wiki/Esri_grid
