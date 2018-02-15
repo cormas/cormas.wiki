@@ -1,3 +1,8 @@
+# 2017
+- Grover J., Papoulias N., Stinckwich S. and Bommel P., 2017.  Pragmatic Insights: Live UIs for Agent-Based Modelling in Pharo. ESUG IWST 2017, International Workshop on Smalltalk Technologies, September 2017, Maribor, Slovenia IWST '17 Proceedings of the 12th edition of the International Workshop on Smalltalk Technologies. Maribor, Slovenia — September 04 - 08, 2017. ISBN: 978-1-4503-5554-4 doi: 10.1145/3139903.3139915 
+
+- Le Page C., Abrami G., Becu N., Bommel P., Bonte B., Bousquet F., Gaudou B., Müller JP., Philippon D., Taillandier P., 2017. Lessons from implementing in parallel with 3 platforms the same didactic agent-based model. CoMSES Net virtual conference "CoMSES 2017". 1, 2-20 Octobre 2017. [https://forum.comses.net/t/session-on-model-reuse/89](https://forum.comses.net/t/session-on-model-reuse/89)
+
 # 2016
 - Bommel, P., Becu, N., Le Page, C., & Bousquet, F. 2016. Cormas: An Agent-Based Simulation Platform for Coupling Human Decisions with Computerized Dynamics. In T. Kaneda, H. Kanegae, Y. Toyoda, & P. Rizzi (Éd.), Simulation and Gaming in the Network Society. Volume 9 of the series Translational Systems Sciences pp 387-410. Springer Singapore. DOI: 10.1007/978-981-10-0575-6_27
 
