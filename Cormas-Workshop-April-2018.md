@@ -44,11 +44,16 @@ Metacello new
 
 # Program (TBC)
 - April 5th Morning
-     - Conceptualization of Human–computer interaction (HCI) during simulation runs : 1 hour of presentation and discussion of some attempts to conceptualize the HCI aspects of Cormas - by Nick and Nico
+     - Introduction (1 hour)
+     - open slot (1 hour)
+     - Conceptualization of Human–computer interaction (HCI) during simulation runs (1 hour of presentation and discussion) - by Nick and Nico
 - April 5th Afternoon
-     - Training: Pharo for modelers (training session covering Pharo usage, libraries and material related to ABMs) -- by Nick (2 hour session)
+     - Training: Pharo for modelers (training session covering Pharo usage, libraries and material related to ABMs) -- by Nick (1 hour session)
+     - open slot (2 hour)
 - April 6th Morning
      - ongoing research on Cormas development
           - Graphical editor of simple user interface - Cormas VW (Nico)
           - enhancing the Visualization-Probes menu - Cormas VW (Nico)
 - April 6th Afternoon
+ - Training: Pharo for modelers (training session covering Pharo usage, libraries and material related to ABMs) -- by Nick (1 hour session)
+     - open slot (2 hour)
