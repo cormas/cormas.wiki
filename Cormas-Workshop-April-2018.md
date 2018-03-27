@@ -55,5 +55,5 @@ Metacello new
           - Graphical editor of simple user interface - Cormas VW (Nico)
           - enhancing the Visualization-Probes menu - Cormas VW (Nico)
 - April 6th Afternoon
- - Training: Pharo for modelers (training session covering Pharo usage, libraries and material related to ABMs) -- by Nick (1 hour session)
+     - Training: Pharo for modelers (training session covering Pharo usage, libraries and material related to ABMs) -- by Nick (1 hour session)
      - open slot (2 hour)
