@@ -31,6 +31,7 @@ Metacello new
      - current devs by Nico on Cormas (Cormas VW)
      - ..others
 - Training: Pharo for modelers (session covering Pharo usage, libraries and material related to ABMs)
+- Discussion around code and model versioning and repositories
 - Reflexion on interactive modeling and simulation within Participatory modeling
 - a tutorial “Cormas-pharo for dummies”
      - how to install
@@ -46,7 +47,7 @@ Metacello new
 - April 5th Morning
      - Introduction (1 hour)
      - open slot (1 hour)
-     - Conceptualization of Human–computer interaction (HCI) during simulation runs (1 hour of presentation and discussion) - by Nick and Nico
+     - HCI Conceptualization & Languages for ABMs (1 hour of presentation and discussion) - by Nick and Nico
 - April 5th Afternoon
      - Training: Pharo for modelers (training session covering Pharo usage, libraries and material related to ABMs) -- by Nick (1 hour session)
      - open slot (2 hour)
