@@ -47,6 +47,7 @@ Metacello new
 - April 5th Morning
      - Introduction (1 hour)
      - open slot (1 hour)
+     - Installing Pharo
      - HCI Conceptualization & Languages for ABMs (1 hour of presentation and discussion) - by Nick and Nico
 - April 5th Afternoon
      - Training: Pharo for modelers (training session covering Pharo usage, libraries and material related to ABMs) -- by Nick (1 hour session)
