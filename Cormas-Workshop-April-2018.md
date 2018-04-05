@@ -61,3 +61,6 @@ Metacello new
      - Training: Pharo for modelers (training session covering Pharo usage, libraries and material related to ABMs) -- by Nick (1 hour session)
      - Pick/Show a "large" VW Model that can be used for Testing (+R-Bridge, Sensitivity Analysis)
      - open slot (1 hour)
+
+## NOTE for Linux ##
+Some issues known with Linux 64 bis. So users need to install some stuff before using cormas !
