@@ -63,4 +63,11 @@ Metacello new
      - open slot (1 hour)
 
 ## NOTE for Linux ##
-Some issues known with Linux 64 bis. So users need to install some stuff before using cormas !
+Some issues known with Linux 64 bis. So users need to install some [stuff before](https://pharo.org/gnu-linux-installation) using cormas !
+
+        sudo dpkg --add-architecture i386 
+        sudo apt-get update 
+        sudo apt-get install libx11-6:i386 
+        sudo apt-get install libgl1-mesa-glx:i386 
+        sudo apt-get install libfontconfig1:i386 
+        sudo apt-get install libssl1.0.0:i386 
