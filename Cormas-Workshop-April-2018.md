@@ -9,7 +9,7 @@
 - Pierre Bommel
 - Hernán Morales Durand by Discord confcall (see above) from  Buenos Aires (-4 hours from Paris time)
 - Etienne Delay
-- others to confirm
+- Bruno Bonté
 # Prepare your Pharo image before attending
 
 Load the last CORMAS dev version in a Pharo 6.1 image : 
