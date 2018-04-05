@@ -71,3 +71,8 @@ Some issues known with Linux 64 bis. So users need to install some [stuff before
         sudo apt-get install libgl1-mesa-glx:i386 
         sudo apt-get install libfontconfig1:i386 
         sudo apt-get install libssl1.0.0:i386 
+
+once is done you can run pharo 64 AND/OR 32 
+
+### Installation frome scrach 
+We can run a image with pharo `./pharo ~/files/mybestCormas.image`
