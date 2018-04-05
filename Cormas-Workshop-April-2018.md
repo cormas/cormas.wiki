@@ -50,7 +50,7 @@ Metacello new
      - HCI Conceptualization & Languages for ABMs (1 hour of presentation and discussion) - by Nick and Nico
 - April 5th Afternoon
      - Training: Pharo for modelers (training session covering Pharo usage, libraries and material related to ABMs) -- by Nick (1 hour session)
-     - Porting current VW UI (Packages and current status -- Hernán)
+     - Porting current VW UI (Packages and current status -- Hernán -- Connection with OpenPonk)
      - General Strategy for Pharo port (versioning and responsibilities).
 - April 6th Morning
      - ongoing research on Cormas development (optional ++ habitus / distribution)
