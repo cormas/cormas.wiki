@@ -1,4 +1,4 @@
-#THIS TITLE refers to itself, ie. yourself - Development Directions for Cormas-Pharo 
+# THIS TITLE refers to itself, ie. yourself - Development Directions for Cormas-Pharo 
 v. 2018-04-06 : 
 
 **Attendees**: Nico, Bruno, Nick, Pierre, Etienne, Hernan, Serge
