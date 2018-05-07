@@ -82,7 +82,7 @@ We can run a image with pharo `./pharo ~/files/mybestCormas.image`
 
 # Workshop outputs
 
-We aggree on serevarl development directions on which we can work
+We aggree on several development directions on which we can work
 Development Directions for Cormas-Pharo 
 v. 2018-04-06 : 
 Attendees: Nico, Bruno, Nick, Pierre, Etienne, Hernan, Serge
