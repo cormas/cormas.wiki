@@ -80,7 +80,8 @@ We can run a image with pharo `./pharo ~/files/mybestCormas.image`
 
 
 
-#Workshop outputs
+# Workshop outputs
+
 We aggree on serevarl development directions on which we can work
 Development Directions for Cormas-Pharo 
 v. 2018-04-06 : 
