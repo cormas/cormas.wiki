@@ -36,10 +36,31 @@ aModel simManager
 ``` 
 Last step ... stock output in a `output.json` file `CmOpenMoleExchange saveJSONFile: aModel data`. Once you have a nice example method, you can now interact with the command line.
 
+The entier method is : 
+```
+example2_OM
+    | conf aModel |
+    conf := CmOpenMoleExchange loadJSONFile: 'input.json'.
+    aModel := self newWithProgrammableScenario
+        numberOfFires: (conf at: #numberOfFires) ;
+        numberOfFiremen: (conf at: #numberOfFiremen);
+        percentageOfTrees: (conf at: #percentageOfTrees);
+        dimensions: (conf at: #dimensionMin) -> (conf at: #dimensionMax);
+        activeControl: #step:;
+        initSimulation.
+    aModel simManager
+        initializeSimulation;
+        finalTime: 100;
+        runSimulation.
+    CmOpenMoleExchange saveJSONFile: aModel data
+```
+### basic command line interface
 
-* `curl https://get.pharo.org | bash`
-* `./pharo Pharo.image config http://ss3.gemstone.com/ss/Cormas --install=development`
-* `./pharo --headless Pharo.image eval 'CMFireAutomataModel example2_OM'`
+```
+curl https://get.pharo.org | bash
+./pharo Pharo.image config http://ss3.gemstone.com/ss/Cormas --install=development
+./pharo --headless Pharo.image eval 'CMFireAutomataModel example2_OM'
+```
 
 ## Create a pharo docker file
 ```
