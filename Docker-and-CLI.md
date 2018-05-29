@@ -1,7 +1,7 @@
 
 ```
 # Set the base image
-FROM alpine
+FROM ubuntu
 # Dockerfile author / maintainer
 MAINTAINER Etienne Delay <etienne.delay@cirad.fr>
 
