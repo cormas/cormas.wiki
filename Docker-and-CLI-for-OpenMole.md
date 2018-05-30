@@ -86,6 +86,7 @@ cd dockerCormas/
 sudo docker build -t cormas .
 sudo docker run --name cormas_instance -t cormas
 ```
+If you need to push a new pharo docker version `sudo docker push elcep/cormas`
 
 ## Use pharo commande line inside Docker
 
