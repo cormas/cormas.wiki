@@ -79,6 +79,13 @@ RUN curl https://get.pharo.org | bash
 RUN ./pharo Pharo.image config http://ss3.gemstone.com/ss/Cormas --install=development
 
 ```
+Go in the same file as you dockerfile
+
+```
+cd dockerCormas/
+sudo docker build -t cormas .
+sudo docker run --name cormas_instance -t cormas
+```
 
 ## Use pharo commande line inside Docker
 
