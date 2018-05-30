@@ -65,7 +65,7 @@ curl https://get.pharo.org | bash
 ## Create a pharo docker file
 ```
 # Set the base image
-FROM ubuntu
+FROM ubuntu:16.04
 # Dockerfile author / maintainer
 MAINTAINER Etienne Delay <etienne.delay@cirad.fr>
 
