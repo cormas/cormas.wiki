@@ -85,6 +85,8 @@ Go in the same file as you dockerfile
 cd dockerCormas/
 sudo docker build -t cormas .
 sudo docker run --name cormas_instance -t cormas
+sudo docker run -ti --volume ./input.json cormas ./pharo Pharo.image eval 'CMFireAutomataModel simuOpenMole'
+
 ```
 If you need to push an existing pharo/docker version : 
 ```
