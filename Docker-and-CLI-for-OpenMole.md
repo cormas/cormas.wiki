@@ -18,7 +18,7 @@ In your `example` model method you need to map variable from the JSON file. Usin
 ```
 You use `conf := CmOpenMoleExchange loadJSONFile: 'input.json'.`to read the `input.json` file. Once the conf file is red, you need to map variable from the dictionary.
 
-```
+```Smalltalk
 aModel := self newWithProgrammableScenario
         numberOfFires: (conf at: #numberOfFires) ;
         numberOfFiremen: (conf at: #numberOfFiremen);
@@ -28,7 +28,7 @@ aModel := self newWithProgrammableScenario
         initSimulation.
 ```
 Defined END value for your model
-```
+```Smalltalk
 aModel simManager
         initializeSimulation;
         finalTime: 100;
@@ -37,7 +37,7 @@ aModel simManager
 Last step ... stock output in a `output.json` file `CmOpenMoleExchange saveJSONFile: aModel data`. Once you have a nice example method, you can now interact with the command line.
 
 The entire method is : 
-```
+```Smalltalk
 example2_OM
     | conf aModel |
     conf := CmOpenMoleExchange loadJSONFile: 'input.json'.
@@ -56,7 +56,7 @@ example2_OM
 ```
 ### basic command line interface
 
-```
+```shell
 curl https://get.pharo.org | bash
 ./pharo Pharo.image config http://ss3.gemstone.com/ss/Cormas --install=development
 ./pharo --headless Pharo.image eval 'CMFireAutomataModel example2_OM'
@@ -81,7 +81,7 @@ RUN ./pharo Pharo.image config http://ss3.gemstone.com/ss/Cormas --install=devel
 ```
 Go in the same file as you dockerfile
 
-```
+```shell
 cd dockerCormas/
 sudo docker build -t cormas .
 sudo docker run --name cormas_instance -t cormas
@@ -89,7 +89,7 @@ sudo docker run -ti --volume ./input.json cormas ./pharo Pharo.image eval 'CMFir
 
 ```
 If you need to push an existing pharo/docker version : 
-```
+```shell
 sudo docker tag cormas elcep/cormas
 sudo docker push elcep/cormas`
 ```
