@@ -6,7 +6,7 @@ Using the Pharo [Command Line Handler](https://www.google.com/url?sa=t&rct=j&q=&
 Interact with pharo in command line is possible if you have prepared your Cormas model a little bit before using the command line.
 
 ### Cormas Methods and schedulers.
-In your `exemple` model method you need to map variable from the JSON file. Using the `Cormas-Model-Firemen` as an example and considering an `input.json` file as : 
+In your `example` model method you need to map variable from the JSON file. Using the `Cormas-Model-Firemen` as an example and considering an `input.json` file as : 
 ```
 {
     "numberOfFires": 3,
