@@ -36,7 +36,7 @@ aModel simManager
 ``` 
 Last step ... stock output in a `output.json` file `CmOpenMoleExchange saveJSONFile: aModel data`. Once you have a nice example method, you can now interact with the command line.
 
-The entier method is : 
+The entire method is : 
 ```
 example2_OM
     | conf aModel |
