@@ -1,7 +1,7 @@
 ## Cormas-Dev ConfCall Meeting - February 7th : 2:30 PM to 4:30 PM
 
 ### Topics
-* [issues]asRational in pharo is asFraction do we still use randomFloatFrom or use Random next ?
+* [issues][asRational in pharo is asFraction](https://github.com/cormas/cormas/issues/34) do we still use randomFloatFrom or use Random next ?
 * [update] Nicolas deal with POV
 * [update] Bruno deal with menus
 
