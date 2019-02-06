@@ -4,6 +4,7 @@
 * [issues][asRational in pharo is asFraction](https://github.com/cormas/cormas/issues/34) do we still use randomFloatFrom or use Random next ?
 * [update] Nicolas deal with POV
 * [update] Bruno deal with menus
+* [update] Etienne : Cormas Booklet evolution with pharo 7 and travis
 
 ## Cormas-Dev ConfCall Meeting - May 30th : 3:30 PM to 4:30 PM
 
