@@ -8,11 +8,13 @@ To install the developement version in Pharo 6, please evaluate:
 
 ```smalltalk
 Metacello new
-	smalltalkhubUser: 'SergeStinckwich' project: 'CORMAS';
-	configuration: 'Cormas';
-	version: #development;
+	onWarningLog;
+	repository: 'github://cormas/cormas/repository';
+	baseline: 'Cormas';
 	load.
 ```
+
+The developement version is currently being ported to Pharo 7.
 
 # Logical Structure
 
