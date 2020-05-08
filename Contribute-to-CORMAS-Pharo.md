@@ -59,3 +59,14 @@ IceTipRepositoriesBrowser new openWithSpec
     - Commit
     - Push
     - Pull Request
+
+# A step by step guide to help you commit and push (added by Nicolas but only works if you don't update Iceberg)
+You made modifications in your image which you would like to share/upload on the github repository, but you are still not sure how to do? This step by step guide may help you. Note that this is a simple guide. If requested, you can find more details in the other sections.
+Note : This guide works for Pharo 6.1, but may not be up to date for the latest version of Iceberg
+
+* In your pharo image, open Iceberg
+* Select the Repository named 'cormas', right clic and select 'Synchronize repository...' ,
+* A new window opens which will allow you to comment, commit and push
+* when you push, it pushes to your own personnal branch of the cormas github repository. Therefore, you need to merge your personnal branch with the cormas master branch in order to share your modifications with everyone.
+* To merge your personnal branch with the master branch (see why above), go to  https://github.com/cormas/cormas, select your personnal branch, and create a 'Pull Request' from your commit.
+* This procedure will launch an automatic verification process that uses a deployment tool called Travis. This automatic process may take 7 to 8 minutes. When Travis has finish the verifications, the process will appear in green color meaning that it was succesful. After this operation, your personnal code branch of cormas on github, will be automatically merged with the cormas master branch (and eventually your personnal branch will deleted automatically as well). You're done!
