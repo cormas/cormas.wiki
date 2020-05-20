@@ -1,3 +1,5 @@
+I think we should use the contributing guide instead: https://github.com/cormas/cormas/blob/master/CONTRIBUTING.md
+
   - The following workflow assumes Pharo 7.
   - Assume main repository always has new changes, and sync your fork with upstream (upstream = origin repository forked by you). Replace <username> with your GitHub username below:
 
