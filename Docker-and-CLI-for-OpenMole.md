@@ -59,7 +59,7 @@ example2_OM
 ```shell
 curl https://get.pharo.org | bash
 ./pharo Pharo.image config http://ss3.gemstone.com/ss/Cormas --install=development
-./pharo --headless Pharo.image eval 'CMFireAutomataModel example2_OM'
+./pharo --headless Pharo.image eval 'CMFireAutomataModel simuOpenMole2'
 ```
 
 ## Create a pharo docker file
@@ -95,6 +95,45 @@ sudo docker push elcep/cormas`
 ```
 
 ## Use pharo commande line inside Docker
+
+Run CORMAS in docker in CLI, interactively 
+```shell
+docker run -it elcep/cormas bash
+
+```
+
+Test if pharo is running like a charme
+
+```shell
+#./pharo --headless Pharo.image eval 1 + 1
+pthread_setschedparam failed: Operation not permitted
+This VM uses a separate heartbeat thread to update its internal clock
+and handle events.  For best operation, this thread should run at a
+higher priority, however the VM was unable to change the priority.  The
+effect is that heavily loaded systems may experience some latency
+issues.  If this occurs, please create the appropriate configuration
+file in /etc/security/limits.d/ as shown below:
+
+cat <<END | sudo tee /etc/security/limits.d/pharo.conf
+*      hard    rtprio  2
+*      soft    rtprio  2
+END
+
+and report to the pharo mailing list whether this improves behaviour.
+
+You will need to log out and log back in for the limits to take effect.
+For more information please see
+https://github.com/OpenSmalltalk/opensmalltalk-vm/releases/tag/r3732#linux
+2
+
+```
+So the answer to the CLI `./pharo --headless Pharo.image eval 1 + 1` is `2`
+
+You can now try to run the fireman model inside the docker.  Inside your container you can create a `input.json` file in `/` as described previously. 
+
+Then run `./pharo --headless Pharo.image eval 'CMFireAutomataModel simuOpenMole2'` create an output.json within the tree number of your simulation !   
+
+
 
 ## TODO
 * Remove ubuntu and use [Alpine](https://hub.docker.com/_/alpine/)
