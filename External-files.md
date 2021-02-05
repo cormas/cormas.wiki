@@ -2,7 +2,8 @@ In Cormas, a model is composed of different files (grouped into a folder labeled
 
 - Smalltalk code (pcl or pst files)
 - maps files. Maps files are ASCII files encoded with ESRI: https://en.wikipedia.org/wiki/Esri_grid
-- environments files. These files use the following syntax:
+- [cells](../Cells:-directory-with-environment-definition-files) directory.
+- optionally environments files. This file format is overridden by the cells directory, but it is still possible to convert from an env file into a cells directory. These files use the following syntax:
 
 ```
 dimensions	[numCols numLines]
