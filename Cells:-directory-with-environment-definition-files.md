@@ -9,7 +9,7 @@ A cells directory contains two kinds of files: `spaceModel.yml` and `<attribute 
 The `spaceModel.yml` defines the structure of the space, such as dimensions, connectivity, and attributes.
 The file is written in the [YAML](https://yaml.org/) format, which may look like:
 
-```
+```YAML
 version: 0.0.1
 dimensions: [40, 50]
 closed: true
