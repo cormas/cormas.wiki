@@ -42,11 +42,11 @@ Summarizing: CORMAS in Pharo has no good support for "user models" yet. Either t
 ## Metadata in a project
 
 - Currently model metadata is kept in class methods contained in .st files. This includes:
--- Author(s) information: name, e-mail
--- Date
--- Comments
+  - Author(s) information: name, e-mail
+  - Date
+  - Comments
 
-But more metadata could be added:
+But more metadata could be added such as:
 
 - Language
 - Supported CORMAS versions
