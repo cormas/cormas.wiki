@@ -26,16 +26,18 @@ Summarizing: CORMAS in Pharo has no good support for "user models" yet. Either t
 
 - Users are interested in modifying meta-data from outside Pharo, preferably in XML format. To support this issue, we propose to establish a project-file as a zip file with the following structure:
 
-`- diagrams/        - For example UML diagrams `
-`- doc/             - Documentation related to the model`
-`- dumps/           - `
-`- inputs/          - Input files`
-`- maps/            - For GIS support`
-`- old_versions/    - Older model versions in .st files`
-`- outputs/         - Output files`
-`- video/`
-`- meta-data.xml`
-`- model.st         - Current model (most up to date for the project)`
+```bash
+- diagrams/        - For example UML diagrams 
+- doc/             - Documentation related to the model
+- dumps/           - 
+- inputs/          - Input files
+- maps/            - For GIS support
+- old_versions/    - Older model versions in .st files
+- outputs/         - Output files
+- video/
+- meta-data.xml
+- model.st         - Current model (most up to date for the project)
+```
 
 ## Metadata in a project
 
