@@ -18,24 +18,24 @@ Summarizing: CORMAS in Pharo has no good support for "user models" yet. Either t
 # Proposed solution
 
 - To solve this problem we propose to use project-based usage of CORMAS, without losing the ability to import models directly through the main UI. This will also enable us to preview models from an open dialog window, and to manage versions in an easier way.
--- The user-models are independent of a specific CORMAS installation, so they are preserved between different CORMAS versions or installations. If the user uninstall CORMAS or deletes the application directory, then models are preserved unless specifically are selected for removal.
--- The user models could even be easily located through different CORMAS installations through a standard location under the <home directory>/CORMAS.
--- The built-in models could be considered as baseline models and in that case should be read-only in their original location to ensure stability during testing and prevent errors pushed from Git commits. If the user wants to save a modified copy of a built-in model, such as ECEC, then he should use Save As... pointing to the default standard location for user-models.
+  - The user-models are independent of a specific CORMAS installation, so they are preserved between different CORMAS versions or installations. If the user uninstall CORMAS or deletes the application directory, then models are preserved unless specifically are selected for removal.
+  - The user models could even be easily located through different CORMAS installations through a standard location under the <home directory>/CORMAS.
+  - The built-in models could be considered as baseline models and in that case should be read-only in their original location to ensure stability during testing and prevent errors pushed from Git commits. If the user wants to save a modified copy of a built-in model, such as ECEC, then he should use Save As... pointing to the default standard location for user-models.
 
 # Project file format and structure
 
 - Users are interested in modifying meta-data from outside Pharo, preferably in XML format. To support this issue, we propose to establish a project-file as a zip file with the following structure:
 
-- diagrams/        - For example UML diagrams 
-- doc/             - Documentation related to the model
-- dumps/           - 
-- inputs/          - Input files
-- maps/            - For GIS support
-- old_versions/    - Older model versions in .st files
-- outputs/         - Output files
-- video/
-- meta-data.xml
-- model.st         - Current model (most up to date for the project)
+`- diagrams/        - For example UML diagrams `
+`- doc/             - Documentation related to the model`
+`- dumps/           - `
+`- inputs/          - Input files`
+`- maps/            - For GIS support`
+`- old_versions/    - Older model versions in .st files`
+`- outputs/         - Output files`
+`- video/`
+`- meta-data.xml`
+`- model.st         - Current model (most up to date for the project)`
 
 ## Metadata in a project
 
