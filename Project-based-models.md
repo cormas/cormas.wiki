@@ -24,19 +24,19 @@ Summarizing: CORMAS in Pharo has no good support for "user models" yet. Either t
 
 # Project file format and structure
 
-- Users are interested in modifying meta-data from outside Pharo, preferably in XML format. To support this issue, we propose to establish a project-file as a zip file with the following structure:
+- Users are interested in modifying meta-data from outside Pharo, preferably in a textual file format. We chose the STON format due to its simplicity. To support this issue, we propose to establish a project-file as a ZIP file with the following structure:
 
 ```bash
-- diagrams/        - For example UML diagrams 
-- doc/             - Documentation related to the model
+- diagrams/        - For example UML class diagrams.
+- doc/             - Documentation related to the model in Microdown format.
 - dumps/           - 
 - inputs/          - Input files
 - maps/            - For GIS support
 - old_versions/    - Older model versions in .st files
 - outputs/         - Output files
 - video/
-- meta-data.xml
-- model.st         - Current model (most up to date for the project)
+- metadata.ston    - Information about the project in STON (Dictionary) format.
+- model.st         - Current model (most up to date for the project) in Smalltalk chunk format.
 ```
 
 ## Metadata in a project
@@ -48,9 +48,30 @@ Summarizing: CORMAS in Pharo has no good support for "user models" yet. Either t
 
 But more metadata could be added such as:
 
-- Language
-- Supported CORMAS versions
-- Pharo environment
-- Stars/Ranking
-- Links to related projects
-- Is built-in
+- Language used in the model.
+- Supported CORMAS versions (or minimum CORMAS version supported by the project).
+- OS environment used to build the project.
+- Pharo environment used to build the project.
+- Stars/Ranking.
+- Links to related projects.
+- It is a demo project (shipped with CORMAS installation).
+
+# How to migrate models in the image to CORMAS project files.
+
+- If any of these steps fails for whatever reason, please open an issue.
+- Please make sure you have a clean installation of CORMAS for reproducibility.
+- With all the models of interest loaded into your image, evaluate:
+
+```smalltalk
+CMModel2ProjectMigrator new buildProjects.
+```
+
+- That should generate one ZIP file for each model. Now evaluate: 
+
+```smalltalk
+CMApplicationPreferences settingBaseLocation
+```
+
+- It should answer a String with the default location to search for projects in the "Open Project" window. 
+- Move your CORMAS project (ZIP) files to this directory.
+- Test with the CORMAS UI in File -> Open. 
