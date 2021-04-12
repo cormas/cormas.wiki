@@ -69,9 +69,17 @@ CMModel2ProjectMigrator new buildProjects.
 - That should generate one ZIP file for each model. Now evaluate: 
 
 ```smalltalk
-CMApplicationPreferences settingBaseLocation
+| baseLocation demosPath prefPath |
+
+baseLocation := CMApplicationPreferences settingBaseLocation asFileReference.
+demosPath := baseLocation / 'demos'.
+prefPath := baseLocation / 'preferences'.
+
+demosPath ensureCreateDirectory.
+prefPath ensureCreateDirectory.
+
+(FileSystem workingDirectory allChildrenMatching: '*Model.zip') do: [ : modelRef |
+	modelRef moveTo: demosPath ]
 ```
 
-- It should answer a String with the default location to search for projects in the "Open Project" window. 
-- Move your CORMAS project (ZIP) files to this directory.
 - Test with the CORMAS UI in File -> Open. 
