@@ -31,7 +31,7 @@ Summarizing: CORMAS in Pharo has no good support for "user models" yet. Either t
 - doc/             - Documentation related to the model in Microdown format.
 - dumps/           - 
 - inputs/          - Input files
-- maps/            - For GIS support and the .cells files of the spatial grid
+- maps/            - For GIS support and the .cells files of the spatial grid (see https://github.com/cormas/cormas/wiki/External-files)
 - old_versions/    - Older model versions in .st files
 - outputs/         - Output files
 - video/
