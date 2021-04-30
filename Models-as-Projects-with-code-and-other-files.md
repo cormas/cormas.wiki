@@ -1,3 +1,6 @@
+#Diagram 
+[High level diagram]( https://app.diagrams.net/#G13ps1T088mGZ2uoKdOXgxri49w9vWvC1O)
+
 # Current state
 
 Currently the available CORMAS models in Pharo are provided by the CORMAS installation itself, there are no models contributed by community so far. We could say these are built-in models. For each installation of Pharo CORMAS, they are placed inside the pharo-local/iceberg/cormas/cormas/assets/models/ directory but they are also loaded in the Image as part of a standard installation through Metacello default group.
