@@ -34,7 +34,7 @@ Summarizing: CORMAS in Pharo has no good support for "user models" yet. Either t
 - diagrams/        - For example UML class diagrams.
 - doc/             - Documentation related to the model in Microdown format.
 - dumps/           - Serialization of full organization of the current state of the simulation (point in time). Fuel format.
-- inputs/          - Input files (input parameters, example: db of climate).
+- inputs/          - Input files (input parameters, example: time series data like db of climate).
 - maps/            - For GIS support and the .cells files of the spatial grid (see [External-files])
 - old_versions/    - Older model versions in .st files
 - outputs/         - Output files
